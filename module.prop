@@ -1,7 +1,7 @@
 id=assistant_button_remap
-name=Assitant Button Remapper
+name=Keymap Editor
 version=v1
-versionCode=1
-author=uotlaf
-description=Use the Assistant Button to everything!
+versionCode=2
+author=comma-tose
+description=Makes it easier to edit the default keymap, fork of Assistant Button Remapper by uotlaf
 minMagisk=1500
