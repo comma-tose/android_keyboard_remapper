@@ -41,8 +41,7 @@ LATESTARTSERVICE=false
 
 print_modname() {
   ui_print "*******************************"
-  ui_print "     Magisk Module Remap Google Assitant Button    "
-  ui_print "     Made for Astro                                "
+  ui_print " if you see this the keyboard editor is loading"
   ui_print "*******************************"
 }
 
@@ -64,7 +63,7 @@ REPLACE="
 # Construct your own list here, it will override the example above
 # !DO NOT! remove this if you don't need to replace anything, leave it empty as it is now
 REPLACE="
-/system/usr/keylayout/gpio-keys.kl
+/system/usr/keylayout/Generic.kl
 "
 
 ##########################################################################################
